@@ -1,33 +1,33 @@
-# Maven
-target/
-!.mvn/wrapper/maven-wrapper.jar
+# Maven / Build
+#target/
+#!.mvn/wrapper/maven-wrapper.jar
 
 # Spring Boot config (SECRETS!)
-src/main/resources/application.properties
+#src/main/resources/application.properties
 
 # IDEs
-.idea/
-.vscode/
-*.iml
-*.ipr
-*.iws
+#.idea/
+#.vscode/
+#*.iml
+#*.ipr
+#*.iws
 
 # Eclipse / STS
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings/
-.springBeans
-.sts4-cache/
+#.apt_generated
+#.classpath
+#.factorypath
+#.project
+#.settings/
+#.springBeans
+#.sts4-cache/
 
 # NetBeans
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
+#/nbproject/private/
+#/nbbuild/
+#/dist/
+#/nbdist/
+#/.nb-gradle/
+#build/
 
 # OS
-.DS_Store
+#.DS_Store

@@ -1,0 +1,17 @@
+{
+  "frontendFolder": "C:/github_projecten/management_tool/./frontend",
+  "themeFolder": "themes",
+  "themeResourceFolder": "C:/github_projecten/management_tool/./frontend/generated/jar-resources",
+  "staticOutput": "C:/github_projecten/management_tool/target/classes/META-INF/VAADIN/webapp/VAADIN/static",
+  "generatedFolder": "generated",
+  "statsOutput": "C:\\github_projecten\\management_tool\\target\\classes\\META-INF\\VAADIN\\config",
+  "frontendBundleOutput": "C:\\github_projecten\\management_tool\\target\\classes\\META-INF\\VAADIN\\webapp",
+  "devBundleOutput": "C:/github_projecten/management_tool/src/main/dev-bundle/webapp",
+  "devBundleStatsOutput": "C:/github_projecten/management_tool/src/main/dev-bundle/config",
+  "jarResourcesFolder": "C:/github_projecten/management_tool/./frontend/generated/jar-resources",
+  "themeName": "",
+  "clientServiceWorkerSource": "C:\\github_projecten\\management_tool\\target\\sw.ts",
+  "pwaEnabled": false,
+  "offlineEnabled": false,
+  "offlinePath": "'offline.html'"
+}
